@@ -1,0 +1,9 @@
+# Core Data Science
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+
+# Dashboard
+streamlit
