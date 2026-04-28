@@ -1,6 +1,10 @@
 venv/
-data/
-*.csv
 .ipynb_checkpoints/
 __pycache__/
 .pytest_cache/
+
+# Ignore the local dataset folder and generated data exports
+/data/
+
+# Optional local notebook outputs
+*.nbconvert.ipynb
